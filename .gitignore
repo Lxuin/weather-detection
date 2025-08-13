@@ -1,0 +1,14 @@
+# venv
+.venv/
+# Bytecode / Caches
+__pycache__/
+*.py[cod]
+*.pyo
+# VS Code
+.vscode/
+!.vscode/settings.json
+# OS
+.DS_Store
+Thumbs.db
+# Envs/Secrets
+.env
